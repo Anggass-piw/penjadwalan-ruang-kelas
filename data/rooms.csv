@@ -1,0 +1,6 @@
+room_id,name,capacity,type
+R1,Auditorium A,100,teori
+R2,Ruang B201,85,teori
+R3,Ruang B202,75,teori
+R4,Ruang C101,70,teori
+R5,Ruang C102,65,teori

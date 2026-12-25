@@ -1,0 +1,17 @@
+course_id,course,lecturer_id,students,program,semester,compulsory
+IF101,Algoritma & Pemrograman,D1,60,Informatika,1,1
+IF102,Matematika Diskrit,D2,55,Informatika,1,1
+IF201,Struktur Data,D1,50,Informatika,3,1
+IF202,Basis Data,D3,58,Informatika,3,1
+IF301,Jaringan Komputer,D4,45,Informatika,5,0
+IF302,Kecerdasan Buatan,D2,52,Informatika,5,0
+TS101,Statistika Dasar,D5,70,Statistika,1,1
+TS201,Probabilitas,D5,55,Statistika,3,1
+TS301,Analisis Regresi,D6,40,Statistika,5,0
+MN101,Pengantar Manajemen,D6,65,Manajemen,1,1
+MN201,Akuntansi Biaya,D7,50,Manajemen,3,1
+MN301,Pemasaran Digital,D7,48,Manajemen,5,0
+AK101,Pengantar Akuntansi,D8,62,Akuntansi,1,1
+AK201,Auditing,D8,44,Akuntansi,5,0
+IF303,Pembelajaran Mesin,D3,47,Informatika,6,0
+TS302,Data Mining,D4,42,Statistika,6,0
